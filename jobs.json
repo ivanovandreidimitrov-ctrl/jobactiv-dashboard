@@ -1,25 +1,11 @@
 {
-  "last_updated": "2026-12-01T07:01:33.333748+00:00",
-  "total_jobs": 9,
+  "last_updated": "2026-12-02T07:01:13.336444+00:00",
+  "total_jobs": 13,
   "sources": [
     "remoteok",
     "eJobs"
   ],
   "jobs": [
-    {
-      "id": "eJobs-99258309",
-      "source": "eJobs",
-      "title": "Electrician Electromecanic",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-01T07:01:10.567545+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567551+00:00"
-    },
     {
       "id": "eJobs-99257856",
       "source": "eJobs",
@@ -31,8 +17,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-01T07:01:10.567515+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567522+00:00"
+      "posted_at": "2026-12-02T07:00:50.313556+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313562+00:00"
     },
     {
       "id": "eJobs-99265018",
@@ -45,22 +31,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-01T07:01:10.567487+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567493+00:00"
+      "posted_at": "2026-12-02T07:00:50.313533+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313538+00:00"
     },
     {
-      "id": "eJobs-99273372",
+      "id": "eJobs-99258309",
       "source": "eJobs",
-      "title": "Tehnician Teren Stivuitoare",
+      "title": "Electrician Electromecanic",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-01T07:01:10.567457+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567463+00:00"
+      "posted_at": "2026-12-02T07:00:50.313498+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313504+00:00"
     },
     {
       "id": "eJobs-99271552",
@@ -73,8 +59,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-01T07:01:10.567432+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567440+00:00"
+      "posted_at": "2026-12-02T07:00:50.313471+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313477+00:00"
     },
     {
       "id": "eJobs-99262334",
@@ -87,8 +73,78 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-01T07:01:10.567383+00:00",
-      "scraped_at": "2026-12-01T07:01:10.567407+00:00"
+      "posted_at": "2026-12-02T07:00:50.313444+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313450+00:00"
+    },
+    {
+      "id": "eJobs-99273372",
+      "source": "eJobs",
+      "title": "Tehnician Teren Stivuitoare",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-02T07:00:50.313319+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313324+00:00"
+    },
+    {
+      "id": "eJobs-99286198",
+      "source": "eJobs",
+      "title": "Manager Magazine Floresti Cluj",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/manager-magazine-floresti-cluj/99286198",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-02T07:00:50.313300+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313306+00:00"
+    },
+    {
+      "id": "eJobs-99286305",
+      "source": "eJobs",
+      "title": "Asistent Manager",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/asistent-manager/99286305",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-02T07:00:50.313271+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313277+00:00"
+    },
+    {
+      "id": "eJobs-99286267",
+      "source": "eJobs",
+      "title": "Tehnician Mentenanta Instalatii Electrice Brasov Timisoara",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-mentenanta-instalatii-electrice-brasov-timisoara/99286267",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-02T07:00:50.313228+00:00",
+      "scraped_at": "2026-12-02T07:00:50.313250+00:00"
+    },
+    {
+      "id": "remoteok-1138379",
+      "source": "remoteok",
+      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+      "company": "Luxury Presence",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+      "location": "US Only",
+      "tags": [
+        "programming"
+      ],
+      "description": "<div><span><strong>Luxury Presence </strong>is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over </span><span>30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business.</span></div><div>\n<h2><strong>The Opportunity</strong></h2>\n<p>Client Marketing is how Luxury ",
+      "posted_at": "2026-12-01T01:40:34+00:00",
+      "scraped_at": "2026-12-02T07:00:36.205587+00:00"
     },
     {
       "id": "remoteok-1138357",
@@ -102,7 +158,7 @@
       ],
       "description": "<h3>Company Description</h3><p>Turner &amp; Townsend is a global professional services company with over 22,000 people in more than 60 countries.Â </p><p>Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve peopleâs lives. Working inÂ partnershipÂ makes it possible to deliver the worldâs most impactful projects andÂ programmesÂ as we turn challenge into opportunity and complexity into success.Â </p><",
       "posted_at": "2026-11-30T03:00:55+00:00",
-      "scraped_at": "2026-12-01T07:00:54.461094+00:00"
+      "scraped_at": "2026-12-02T07:00:36.208557+00:00"
     },
     {
       "id": "remoteok-1138356",
@@ -116,7 +172,7 @@
       ],
       "description": "<h3>Company Description</h3><p>M3 Wake Research, an M3USA Company, is an integrated network of premier investigational sites meeting the clinical research needs of global biopharmaceutical, biotechnology, medical device, pharmaceutical and clinical research organizations (CROs). With close to 30 owned and managed research sites across the country, M3 Wake Research is one of the largest independent, multi-site clinical research companies in the US. M3 Wake Research continues to grow through acqui",
       "posted_at": "2026-11-30T02:40:45+00:00",
-      "scraped_at": "2026-12-01T07:00:54.461349+00:00"
+      "scraped_at": "2026-12-02T07:00:36.208678+00:00"
     },
     {
       "id": "remoteok-1138208",
@@ -130,7 +186,7 @@
       ],
       "description": "<p>At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset â",
       "posted_at": "2026-11-27T01:40:38+00:00",
-      "scraped_at": "2026-12-01T07:00:54.477444+00:00"
+      "scraped_at": "2026-12-02T07:00:36.218604+00:00"
     }
   ]
 }
