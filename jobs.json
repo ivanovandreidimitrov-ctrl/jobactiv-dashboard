@@ -1,24 +1,94 @@
 {
-  "last_updated": "2026-12-04T07:01:45.737321+00:00",
-  "total_jobs": 14,
+  "last_updated": "2026-12-05T07:01:26.394825+00:00",
+  "total_jobs": 11,
   "sources": [
-    "remoteok",
-    "eJobs"
+    "eJobs",
+    "remoteok"
   ],
   "jobs": [
     {
-      "id": "eJobs-99271552",
+      "id": "eJobs-99258295",
       "source": "eJobs",
-      "title": "Tehnician Instalator Sisteme De Inchidere",
+      "title": "Business Development Specialist Proiecte Electrice",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-instalator-sisteme-de-inchidere/99271552",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/business-development-specialist-proiecte-electrice/99258295",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-04T07:01:21.796566+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796571+00:00"
+      "posted_at": "2026-12-05T07:01:01.208822+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208828+00:00"
+    },
+    {
+      "id": "eJobs-99257607",
+      "source": "eJobs",
+      "title": "Coordonator Financiar Contabil Administrativ",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/coordonator-financiar-contabil-administrativ/99257607",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208801+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208806+00:00"
+    },
+    {
+      "id": "eJobs-99257623",
+      "source": "eJobs",
+      "title": "Electromecanic Electronist Service Si Mentenanta Utilaje",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electromecanic-electronist-service-si-mentenanta-utilaje/99257623",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208780+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208786+00:00"
+    },
+    {
+      "id": "eJobs-99258309",
+      "source": "eJobs",
+      "title": "Electrician Electromecanic",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208706+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208711+00:00"
+    },
+    {
+      "id": "eJobs-99257856",
+      "source": "eJobs",
+      "title": "Mecanic Electromecanic Intretinere Si Reparatii Utilaje",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/mecanic-electromecanic-intretinere-si-reparatii-utilaje/99257856",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208681+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208686+00:00"
+    },
+    {
+      "id": "eJobs-99265018",
+      "source": "eJobs",
+      "title": "Responsabil Calitate Senior Locatie Oradea",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/responsabil-calitate-senior-locatie-oradea/99265018",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208657+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208663+00:00"
     },
     {
       "id": "eJobs-99273372",
@@ -31,8 +101,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-04T07:01:21.796542+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796547+00:00"
+      "posted_at": "2026-12-05T07:01:01.208627+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208633+00:00"
+    },
+    {
+      "id": "eJobs-99271552",
+      "source": "eJobs",
+      "title": "Tehnician Instalator Sisteme De Inchidere",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-instalator-sisteme-de-inchidere/99271552",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-05T07:01:01.208608+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208614+00:00"
     },
     {
       "id": "eJobs-99262334",
@@ -45,8 +129,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-04T07:01:21.796524+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796529+00:00"
+      "posted_at": "2026-12-05T07:01:01.208586+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208592+00:00"
     },
     {
       "id": "eJobs-99286504",
@@ -59,148 +143,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-04T07:01:21.796504+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796509+00:00"
+      "posted_at": "2026-12-05T07:01:01.208523+00:00",
+      "scraped_at": "2026-12-05T07:01:01.208545+00:00"
     },
     {
-      "id": "eJobs-99290262",
-      "source": "eJobs",
-      "title": "Manager Magazin Action Sfantu Gheorghe",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/manager-magazin-action-sfantu-gheorghe/99290262",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796351+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796356+00:00"
-    },
-    {
-      "id": "eJobs-99290268",
-      "source": "eJobs",
-      "title": "Manager Adjunct Action Sfantu Gheorghe",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/manager-adjunct-action-sfantu-gheorghe/99290268",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796332+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796337+00:00"
-    },
-    {
-      "id": "eJobs-99290495",
-      "source": "eJobs",
-      "title": "Sef Receptie Receptioneri",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/sef-receptie-receptioneri/99290495",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796285+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796291+00:00"
-    },
-    {
-      "id": "eJobs-99290501",
-      "source": "eJobs",
-      "title": "Controlor Tehnic De Calitate Ctc",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/controlor-tehnic-de-calitate-ctc/99290501",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796266+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796271+00:00"
-    },
-    {
-      "id": "eJobs-99290527",
-      "source": "eJobs",
-      "title": "Sef Ocol",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/sef-ocol/99290527",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796242+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796251+00:00"
-    },
-    {
-      "id": "eJobs-99290535",
-      "source": "eJobs",
-      "title": "Inginer Constructii",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-constructii/99290535",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796222+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796228+00:00"
-    },
-    {
-      "id": "eJobs-99290515",
-      "source": "eJobs",
-      "title": "Model Online Streamer Proiect Confidential Discretie Totala",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/model-online-streamer-proiect-confidential-discretie-totala/99290515",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796181+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796189+00:00"
-    },
-    {
-      "id": "eJobs-99290548",
-      "source": "eJobs",
-      "title": "Inginer Automatist Senior Plc Hmi Scada",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-automatist-senior-plc-hmi-scada/99290548",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-04T07:01:21.796125+00:00",
-      "scraped_at": "2026-12-04T07:01:21.796147+00:00"
-    },
-    {
-      "id": "remoteok-1138411",
+      "id": "remoteok-1138524",
       "source": "remoteok",
-      "title": "Staff Product Designer, Design Systems",
-      "company": "Luxury Presence",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
       "location": "US Only",
       "tags": [
-        "design"
+        "customer support"
       ],
-      "description": "<div><span><strong>Luxury Presence </strong>is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over </span><span>30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business.</span></div><div>\n<h2><strong>About the role</strong></h2>\n<p>Our design system decides how ev",
-      "posted_at": "2026-12-01T18:20:20+00:00",
-      "scraped_at": "2026-12-04T07:00:51.099725+00:00"
-    },
-    {
-      "id": "remoteok-1138379",
-      "source": "remoteok",
-      "title": "Staff Product Engineer, Client Marketing - US (Remote)",
-      "company": "Luxury Presence",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
-      "location": "US Only",
-      "tags": [
-        "programming"
-      ],
-      "description": "<div><span><strong>Luxury Presence </strong>is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over </span><span>30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business.</span></div><div>\n<h2><strong>The Opportunity</strong></h2>\n<p>Client Marketing is how Luxury ",
-      "posted_at": "2026-12-01T01:40:34+00:00",
-      "scraped_at": "2026-12-04T07:00:51.102093+00:00"
+      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
+      "posted_at": "2026-12-03T14:40:13+00:00",
+      "scraped_at": "2026-12-05T07:00:45.014289+00:00"
     }
   ]
 }
