@@ -1,24 +1,75 @@
 {
-  "last_updated": "2026-12-05T07:01:26.394825+00:00",
-  "total_jobs": 11,
+  "last_updated": "2026-12-06T20:27:00.316659+00:00",
+  "total_jobs": 17,
   "sources": [
     "eJobs",
-    "remoteok"
+    "remoteok",
+    "wwr"
   ],
   "jobs": [
     {
-      "id": "eJobs-99258295",
+      "id": "wwr--8069543125681439060",
+      "source": "wwr",
+      "title": "Structural Practice Lead, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-structural-practice-lead-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Arlington, VA, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities t",
+      "posted_at": "Sun, 06 Dec 2026 10:00:09 +0000",
+      "scraped_at": "2026-12-06T20:26:22.532954+00:00"
+    },
+    {
+      "id": "wwr-1519689488327660047",
+      "source": "wwr",
+      "title": "Project Controls Senior Manager",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-project-controls-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Denver, CO, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thri",
+      "posted_at": "Sun, 06 Dec 2026 09:40:09 +0000",
+      "scraped_at": "2026-12-06T20:26:22.533777+00:00"
+    },
+    {
+      "id": "wwr--5403932472574154476",
+      "source": "wwr",
+      "title": "Senior ICT Designer, Remote (US)",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Arlington, VA, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities t",
+      "posted_at": "Sat, 05 Dec 2026 14:20:06 +0000",
+      "scraped_at": "2026-12-06T20:26:22.552141+00:00"
+    },
+    {
+      "id": "eJobs-99289087",
       "source": "eJobs",
-      "title": "Business Development Specialist Proiecte Electrice",
+      "title": "Bistrita Curs Gratis Competente Digitale Diploma Ue",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/business-development-specialist-proiecte-electrice/99258295",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/bistrita-curs-gratis-competente-digitale-diploma-ue/99289087",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208822+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208828+00:00"
+      "posted_at": "2026-12-06T20:26:34.225183+00:00",
+      "scraped_at": "2026-12-06T20:26:34.225199+00:00"
+    },
+    {
+      "id": "eJobs-99289090",
+      "source": "eJobs",
+      "title": "Bihor Curs Gratis Competente Digitale Diploma Valabila Ue",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/bihor-curs-gratis-competente-digitale-diploma-valabila-ue/99289090",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-06T20:26:34.225121+00:00",
+      "scraped_at": "2026-12-06T20:26:34.225137+00:00"
     },
     {
       "id": "eJobs-99257607",
@@ -31,8 +82,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208801+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208806+00:00"
+      "posted_at": "2026-12-06T20:26:34.225056+00:00",
+      "scraped_at": "2026-12-06T20:26:34.225072+00:00"
     },
     {
       "id": "eJobs-99257623",
@@ -45,22 +96,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208780+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208786+00:00"
+      "posted_at": "2026-12-06T20:26:34.224994+00:00",
+      "scraped_at": "2026-12-06T20:26:34.225013+00:00"
     },
     {
-      "id": "eJobs-99258309",
+      "id": "eJobs-99258295",
       "source": "eJobs",
-      "title": "Electrician Electromecanic",
+      "title": "Business Development Specialist Proiecte Electrice",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/business-development-specialist-proiecte-electrice/99258295",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208706+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208711+00:00"
+      "posted_at": "2026-12-06T20:26:34.224863+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224882+00:00"
     },
     {
       "id": "eJobs-99257856",
@@ -73,8 +124,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208681+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208686+00:00"
+      "posted_at": "2026-12-06T20:26:34.224761+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224777+00:00"
     },
     {
       "id": "eJobs-99265018",
@@ -87,22 +138,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208657+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208663+00:00"
+      "posted_at": "2026-12-06T20:26:34.224687+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224704+00:00"
     },
     {
-      "id": "eJobs-99273372",
+      "id": "eJobs-99258309",
       "source": "eJobs",
-      "title": "Tehnician Teren Stivuitoare",
+      "title": "Electrician Electromecanic",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208627+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208633+00:00"
+      "posted_at": "2026-12-06T20:26:34.224614+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224630+00:00"
     },
     {
       "id": "eJobs-99271552",
@@ -115,8 +166,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208608+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208614+00:00"
+      "posted_at": "2026-12-06T20:26:34.224545+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224562+00:00"
+    },
+    {
+      "id": "eJobs-99273372",
+      "source": "eJobs",
+      "title": "Tehnician Teren Stivuitoare",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-06T20:26:34.224480+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224495+00:00"
     },
     {
       "id": "eJobs-99262334",
@@ -129,8 +194,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208586+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208592+00:00"
+      "posted_at": "2026-12-06T20:26:34.224426+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224443+00:00"
     },
     {
       "id": "eJobs-99286504",
@@ -143,8 +208,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-05T07:01:01.208523+00:00",
-      "scraped_at": "2026-12-05T07:01:01.208545+00:00"
+      "posted_at": "2026-12-06T20:26:34.224341+00:00",
+      "scraped_at": "2026-12-06T20:26:34.224377+00:00"
+    },
+    {
+      "id": "remoteok-1138623",
+      "source": "remoteok",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "company": "Assignar",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "location": "Oceania",
+      "tags": [
+        "programming"
+      ],
+      "description": "<h1><b><strong>Forward Deployed Engineer</strong></b></h1><ul><li><span>Full time</span></li><li><span>Location: Brisbane, Queensland. Hybrid / remote friendly</span></li><li><span>Level: Senior / Mid-level</span></li></ul><p><span>This isn't a traditional engineering role. We're looking for someone who lives at the intersection of AI, customer obsession, and shipping: someone who believes the future of software is built with intelligence, not just by hand.</span></p><p><span>Timing: we're hirin",
+      "posted_at": "2026-12-05T13:40:04+00:00",
+      "scraped_at": "2026-12-06T20:26:18.644796+00:00"
     },
     {
       "id": "remoteok-1138524",
@@ -158,7 +237,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-03T14:40:13+00:00",
-      "scraped_at": "2026-12-05T07:00:45.014289+00:00"
+      "scraped_at": "2026-12-06T20:26:18.671641+00:00"
     }
   ]
 }
