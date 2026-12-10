@@ -1,23 +1,24 @@
 {
-  "last_updated": "2026-12-09T07:01:30.152821+00:00",
-  "total_jobs": 15,
+  "last_updated": "2026-12-10T07:01:10.627590+00:00",
+  "total_jobs": 12,
   "sources": [
     "remoteok",
-    "wwr",
     "eJobs"
   ],
   "jobs": [
     {
-      "id": "wwr-4443841364389171261",
-      "source": "wwr",
-      "title": "ICT Designer, Remote (US)",
-      "company": "AECOM",
-      "url": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "location": "Remote",
-      "tags": [],
-      "description": "Headquarters:  Arlington, VA, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities t",
-      "posted_at": "Mon, 07 Dec 2026 18:00:20 +0000",
-      "scraped_at": "2026-12-09T07:00:50.909845+00:00"
+      "id": "eJobs-99262334",
+      "source": "eJobs",
+      "title": "Sales Manager Pv Bess M F D",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/sales-manager-pv-bess-m-f-d/99262334",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-10T07:00:46.088924+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088929+00:00"
     },
     {
       "id": "eJobs-99257856",
@@ -30,8 +31,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558585+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558590+00:00"
+      "posted_at": "2026-12-10T07:00:46.088904+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088909+00:00"
     },
     {
       "id": "eJobs-99286504",
@@ -44,8 +45,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558546+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558552+00:00"
+      "posted_at": "2026-12-10T07:00:46.088881+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088886+00:00"
     },
     {
       "id": "eJobs-99291594",
@@ -58,8 +59,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558473+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558478+00:00"
+      "posted_at": "2026-12-10T07:00:46.088742+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088747+00:00"
     },
     {
       "id": "eJobs-99291599",
@@ -72,64 +73,36 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558448+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558454+00:00"
+      "posted_at": "2026-12-10T07:00:46.088718+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088724+00:00"
     },
     {
-      "id": "eJobs-99293820",
+      "id": "eJobs-99294203",
       "source": "eJobs",
-      "title": "Operator Presa Sef Schimb Fabrica Teius",
+      "title": "Digital Marketing Specialist Europa Travel",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/operator-presa-sef-schimb-fabrica-teius/99293820",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/digital-marketing-specialist-europa-travel/99294203",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558317+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558322+00:00"
+      "posted_at": "2026-12-10T07:00:46.088638+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088644+00:00"
     },
     {
-      "id": "eJobs-99293831",
+      "id": "eJobs-99294455",
       "source": "eJobs",
-      "title": "Assistant Project Manager Inginer Constructii Instalatii",
+      "title": "Adjunct Manager Productie",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/assistant-project-manager-inginer-constructii-instalatii/99293831",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/adjunct-manager-productie/99294455",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-09T07:01:06.558280+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558286+00:00"
-    },
-    {
-      "id": "eJobs-99293837",
-      "source": "eJobs",
-      "title": "Tehnician Laborant In Constructii Bucuresti Jilava",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-laborant-in-constructii-bucuresti-jilava/99293837",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-09T07:01:06.558250+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558256+00:00"
-    },
-    {
-      "id": "eJobs-99293847",
-      "source": "eJobs",
-      "title": "Tehnician Control Calitate Timisoara 2 Schimburi",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-control-calitate-timisoara-2-schimburi/99293847",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-09T07:01:06.558163+00:00",
-      "scraped_at": "2026-12-09T07:01:06.558187+00:00"
+      "posted_at": "2026-12-10T07:00:46.088549+00:00",
+      "scraped_at": "2026-12-10T07:00:46.088571+00:00"
     },
     {
       "id": "remoteok-1138753",
@@ -143,7 +116,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-08T06:40:07+00:00",
-      "scraped_at": "2026-12-09T07:00:48.158433+00:00"
+      "scraped_at": "2026-12-10T07:00:31.127848+00:00"
     },
     {
       "id": "remoteok-1138752",
@@ -157,7 +130,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-08T06:20:07+00:00",
-      "scraped_at": "2026-12-09T07:00:48.158638+00:00"
+      "scraped_at": "2026-12-10T07:00:31.128146+00:00"
     },
     {
       "id": "remoteok-1138701",
@@ -171,7 +144,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-07T06:20:04+00:00",
-      "scraped_at": "2026-12-09T07:00:48.166164+00:00"
+      "scraped_at": "2026-12-10T07:00:31.136371+00:00"
     },
     {
       "id": "remoteok-1138698",
@@ -185,7 +158,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-07T05:20:04+00:00",
-      "scraped_at": "2026-12-09T07:00:48.166721+00:00"
+      "scraped_at": "2026-12-10T07:00:31.137019+00:00"
     },
     {
       "id": "remoteok-1138652",
@@ -199,21 +172,7 @@
       ],
       "description": "<h3>Company Description</h3><p>Turner &amp; Townsend is a global professional services company with over 22,000 people in more than 60 countries.Â </p><p>Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve peopleâs lives. Working inÂ partnershipÂ makes it possible to deliver the worldâs most impactful projects andÂ programmesÂ as we turn challenge into opportunity and complexity into success.Â </p><",
       "posted_at": "2026-12-06T07:00:03+00:00",
-      "scraped_at": "2026-12-09T07:00:48.171434+00:00"
-    },
-    {
-      "id": "remoteok-1138623",
-      "source": "remoteok",
-      "title": "Forward Deployed Engineer (Brisbane)",
-      "company": "Assignar",
-      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-      "location": "Oceania",
-      "tags": [
-        "programming"
-      ],
-      "description": "<h1><b><strong>Forward Deployed Engineer</strong></b></h1><ul><li><span>Full time</span></li><li><span>Location: Brisbane, Queensland. Hybrid / remote friendly</span></li><li><span>Level: Senior / Mid-level</span></li></ul><p><span>This isn't a traditional engineering role. We're looking for someone who lives at the intersection of AI, customer obsession, and shipping: someone who believes the future of software is built with intelligence, not just by hand.</span></p><p><span>Timing: we're hirin",
-      "posted_at": "2026-12-05T13:40:04+00:00",
-      "scraped_at": "2026-12-09T07:00:48.176486+00:00"
+      "scraped_at": "2026-12-10T07:00:31.142233+00:00"
     }
   ]
 }
