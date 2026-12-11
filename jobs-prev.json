@@ -1,0 +1,285 @@
+﻿{
+  "last_updated": "2026-12-07T07:01:22.061955+00:00",
+  "total_jobs": 20,
+  "sources": [
+    "remoteok",
+    "eJobs",
+    "wwr"
+  ],
+  "jobs": [
+    {
+      "id": "wwr--3368093304717081643",
+      "source": "wwr",
+      "title": "Structural Practice Lead, Data Centers - Remote (U.S.)",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-structural-practice-lead-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Arlington, VA, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities t",
+      "posted_at": "Sun, 06 Dec 2026 10:00:09 +0000",
+      "scraped_at": "2026-12-07T07:00:47.327491+00:00"
+    },
+    {
+      "id": "wwr--9177129035739180643",
+      "source": "wwr",
+      "title": "Project Controls Senior Manager",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-project-controls-senior-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Denver, CO, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thri",
+      "posted_at": "Sun, 06 Dec 2026 09:40:09 +0000",
+      "scraped_at": "2026-12-07T07:00:47.328046+00:00"
+    },
+    {
+      "id": "wwr-617667404045788373",
+      "source": "wwr",
+      "title": "Senior ICT Designer, Remote (US)",
+      "company": "AECOM",
+      "url": "https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "location": "Remote",
+      "tags": [],
+      "description": "Headquarters:  Arlington, VA, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities t",
+      "posted_at": "Sat, 05 Dec 2026 14:20:06 +0000",
+      "scraped_at": "2026-12-07T07:00:47.334601+00:00"
+    },
+    {
+      "id": "eJobs-99257623",
+      "source": "eJobs",
+      "title": "Electromecanic Electronist Service Si Mentenanta Utilaje",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electromecanic-electronist-service-si-mentenanta-utilaje/99257623",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810754+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810769+00:00"
+    },
+    {
+      "id": "eJobs-99258309",
+      "source": "eJobs",
+      "title": "Electrician Electromecanic",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810651+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810664+00:00"
+    },
+    {
+      "id": "eJobs-99257856",
+      "source": "eJobs",
+      "title": "Mecanic Electromecanic Intretinere Si Reparatii Utilaje",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/mecanic-electromecanic-intretinere-si-reparatii-utilaje/99257856",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810601+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810615+00:00"
+    },
+    {
+      "id": "eJobs-99265018",
+      "source": "eJobs",
+      "title": "Responsabil Calitate Senior Locatie Oradea",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/responsabil-calitate-senior-locatie-oradea/99265018",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810554+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810567+00:00"
+    },
+    {
+      "id": "eJobs-99273372",
+      "source": "eJobs",
+      "title": "Tehnician Teren Stivuitoare",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810518+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810526+00:00"
+    },
+    {
+      "id": "eJobs-99271552",
+      "source": "eJobs",
+      "title": "Tehnician Instalator Sisteme De Inchidere",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-instalator-sisteme-de-inchidere/99271552",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810477+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810489+00:00"
+    },
+    {
+      "id": "eJobs-99262334",
+      "source": "eJobs",
+      "title": "Sales Manager Pv Bess M F D",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/sales-manager-pv-bess-m-f-d/99262334",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810435+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810449+00:00"
+    },
+    {
+      "id": "eJobs-99286504",
+      "source": "eJobs",
+      "title": "Inginer Tehnician Mentenanta Industriala",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-tehnician-mentenanta-industriala/99286504",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810363+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810375+00:00"
+    },
+    {
+      "id": "eJobs-99291573",
+      "source": "eJobs",
+      "title": "Experti Implementare Proiecte Peo Start 01 01 2027",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/experti-implementare-proiecte-peo-start-01-01-2027/99291573",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810142+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810156+00:00"
+    },
+    {
+      "id": "eJobs-99290743",
+      "source": "eJobs",
+      "title": "Instalator Instalatii Tehnico Sanitare Si De Gaze",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/instalator-instalatii-tehnico-sanitare-si-de-gaze/99290743",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810084+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810095+00:00"
+    },
+    {
+      "id": "eJobs-99291574",
+      "source": "eJobs",
+      "title": "Tehnician Electrician",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-electrician/99291574",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.810028+00:00",
+      "scraped_at": "2026-12-07T07:00:58.810037+00:00"
+    },
+    {
+      "id": "eJobs-99291575",
+      "source": "eJobs",
+      "title": "Instalator Usi Garduri",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/instalator-usi-garduri/99291575",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.809984+00:00",
+      "scraped_at": "2026-12-07T07:00:58.809994+00:00"
+    },
+    {
+      "id": "eJobs-99291577",
+      "source": "eJobs",
+      "title": "Business Development Manager",
+      "company": "ÔÇö",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/business-development-manager/99291577",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-07T07:00:58.809894+00:00",
+      "scraped_at": "2026-12-07T07:00:58.809927+00:00"
+    },
+    {
+      "id": "remoteok-1138652",
+      "source": "remoteok",
+      "title": "Specifications Writer - EV Construction (Anticipated Opening)",
+      "company": "Turner & Townsend",
+      "url": "https://remoteOK.com/remote-jobs/remote-specifications-writer-ev-construction-anticipated-opening-turner-townsend-1138652",
+      "location": "US Only",
+      "tags": [
+        "other"
+      ],
+      "description": "<h3>Company Description</h3><p>Turner &amp; Townsend is a global professional services company with over 22,000 people in more than 60 countries.├é┬á</p><p>Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people├ó┬Ç┬Ös lives. Working in├é┬ápartnership├é┬ámakes it possible to deliver the world├ó┬Ç┬Ös most impactful projects and├é┬áprogrammes├é┬áas we turn challenge into opportunity and complexity into success.├é┬á</p><",
+      "posted_at": "2026-12-06T07:00:03+00:00",
+      "scraped_at": "2026-12-07T07:00:43.995895+00:00"
+    },
+    {
+      "id": "remoteok-1138649",
+      "source": "remoteok",
+      "title": "Senior Power Delivery Project Manager",
+      "company": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
+      "location": "US Only",
+      "tags": [
+        "exec"
+      ],
+      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world├ó┬Ç┬Ös most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
+      "posted_at": "2026-12-06T06:00:05+00:00",
+      "scraped_at": "2026-12-07T07:00:43.996883+00:00"
+    },
+    {
+      "id": "remoteok-1138623",
+      "source": "remoteok",
+      "title": "Forward Deployed Engineer (Brisbane)",
+      "company": "Assignar",
+      "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "location": "Oceania",
+      "tags": [
+        "programming"
+      ],
+      "description": "<h1><b><strong>Forward Deployed Engineer</strong></b></h1><ul><li><span>Full time</span></li><li><span>Location: Brisbane, Queensland. Hybrid / remote friendly</span></li><li><span>Level: Senior / Mid-level</span></li></ul><p><span>This isn't a traditional engineering role. We're looking for someone who lives at the intersection of AI, customer obsession, and shipping: someone who believes the future of software is built with intelligence, not just by hand.</span></p><p><span>Timing: we're hirin",
+      "posted_at": "2026-12-05T13:40:04+00:00",
+      "scraped_at": "2026-12-07T07:00:44.002905+00:00"
+    },
+    {
+      "id": "remoteok-1138524",
+      "source": "remoteok",
+      "title": "Underground Transmission Engineer - U.S. Remote",
+      "company": "AECOM",
+      "url": "https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524",
+      "location": "US Only",
+      "tags": [
+        "customer support"
+      ],
+      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world├ó┬Ç┬Ös most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
+      "posted_at": "2026-12-03T14:40:13+00:00",
+      "scraped_at": "2026-12-07T07:00:44.024050+00:00"
+    }
+  ]
+}

@@ -40,6 +40,14 @@ KEYWORDS_DEFAULT = [
 REMOTE_OK_API = "https://remoteok.com/api"
 WWR_RSS = "https://weworkremotely.com/remote-jobs.rss"
 EJOBS_SEARCH = "https://www.ejobs.ro/locuri-de-munca?q="
+REMOTIVE_API = "https://remotive.com/api/remote-jobs?limit=100"
+JUSTREMOTE_RSS = "https://justremote.co/remote-jobs/rss"
+WORKING_NOMADS_API = "https://workingnomads.com/api/exposed_jobs/"
+HIMALAYAS_API = "https://himalayas.app/jobs/api"
+INDEED_IT_RSS = "https://it.indeed.com/rss?q="  # 403 blockat
+HN_JOBS = "https://news.ycombinator.com/jobs"
+LINKEDIN_API = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+INDEED_COM_RSS = "https://www.indeed.com/rss?q="
 
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "jobs.json")
 DASHBOARD_REPO = os.path.join(os.path.dirname(__file__), "..", "..", "projects", "jobactiv")
@@ -253,6 +261,199 @@ def scrape_ejobs(keywords):
     print(f"  [OK] eJobs: {len(results)} joburi găsite (după filtru strict)")
     return results
 
+# === Remotive (API JSON gratuit) ===
+def scrape_remotive(keywords):
+    """Remotive API JSON — fără auth, 100 joburi per call."""
+    print("[Remotive] Fetching API...")
+    data = fetch_url(REMOTIVE_API, timeout=20)
+    if not data:
+        return []
+    try:
+        jobs = json.loads(data).get("jobs", [])
+    except Exception as e:
+        print(f"  [ERR] Remotive JSON parse: {e}")
+        return []
+    results = []
+    for j in jobs:
+        title = j.get("title", "")
+        text = (title + " " + j.get("description", "") + " " + " ".join(j.get("tags", []))).lower()
+        if not matches_keywords(text, keywords):
+            continue
+        results.append(normalize_job(
+            "remotive", j.get("id", ""), title, j.get("company_name", ""),
+            j.get("url", ""), j.get("candidate_required_location", "Remote"),
+            j.get("tags", []), j.get("description", ""), j.get("publication_date", "")
+        ))
+    print(f"  [OK] Remotive: {len(results)} joburi găsite")
+    return results
+
+# === JustRemote (RSS) ===
+def scrape_justremote(keywords):
+    print("[JustRemote] Fetching RSS...")
+    return _scrape_rss_generic(JUSTREMOTE_RSS, "justremote", keywords)
+
+# === Working Nomads (API JSON) ===
+def scrape_workingnomads(keywords):
+    """Working Nomads API JSON gratuit."""
+    print("[WorkingNomads] Fetching API...")
+    data = fetch_url(WORKING_NOMADS_API, timeout=20)
+    if not data:
+        return []
+    try:
+        jobs = json.loads(data)
+    except Exception as e:
+        print(f"  [ERR] WorkingNomads JSON parse: {e}")
+        return []
+    results = []
+    for j in jobs[:200]:
+        title = j.get("title", "")
+        text = (title + " " + (j.get("tags") or "")).lower()
+        if not matches_keywords(text, keywords):
+            continue
+        results.append(normalize_job(
+            "workingnomads", str(j.get("id", "")), title, j.get("company_name", ""),
+            j.get("url", ""), j.get("location", "Remote"),
+            [j.get("category", "")], j.get("description", "") or "", j.get("pub_date", "")
+        ))
+    print(f"  [OK] WorkingNomads: {len(results)} joburi găsite")
+    return results
+
+def _scrape_rss_generic(feed_url, source_name, keywords):
+    """Helper generic pentru RSS-uri."""
+    data = fetch_url(feed_url, timeout=20)
+    if not data:
+        return []
+    results = []
+    try:
+        root = ET.fromstring(data)
+        items = root.findall(".//item")
+        for item in items:
+            title_el = item.find("title")
+            link_el = item.find("link")
+            desc_el = item.find("description")
+            title = title_el.text if title_el is not None and title_el.text else ""
+            link = link_el.text if link_el is not None and link_el.text else ""
+            desc = desc_el.text if desc_el is not None and desc_el.text else ""
+            if not matches_keywords(title + " " + desc, keywords):
+                continue
+            company = ""
+            if ":" in title:
+                company, title = title.split(":", 1)
+                company = company.strip()
+                title = title.strip()
+            results.append(normalize_job(
+                source_name, link, title, company, link, "Remote", [], desc, ""
+            ))
+    except Exception as e:
+        print(f"  [ERR] {source_name} RSS parse: {e}")
+    print(f"  [OK] {source_name}: {len(results)} joburi găsite")
+    return results
+
+
+# === Indeed (RSS Italia + Global) ===
+def scrape_indeed(keywords):
+    """Indeed RSS feeds — Italia și global."""
+    results = []
+    queries = ["tecnico di cantiere", "site manager", "project manager costruzioni",
+               "BIM coordinator", "capo cantiere", "construction manager",
+               "direttore di cantiere", "responsabile di cantiere",
+               "construction technology", "proptech", "BIM", "digital construction"]
+    seen = set()
+    for q in queries:
+        for base, src_name in [(INDEED_IT_RSS + urllib.parse.quote(q) + "&l=Italia", "indeed-it"),
+                                (INDEED_COM_RSS + urllib.parse.quote(q), "indeed")]:
+            data = fetch_url(base, timeout=15)
+            if not data:
+                continue
+            try:
+                root = ET.fromstring(data)
+                for item in root.findall(".//item"):
+                    t = item.find("title")
+                    l = item.find("link")
+                    d = item.find("description")
+                    if t is None or not t.text:
+                        continue
+                    title = t.text
+                    link = l.text if l is not None and l.text else ""
+                    if link in seen:
+                        continue
+                    seen.add(link)
+                    desc = d.text if d is not None and d.text else ""
+                    # extrage compania din titlu "Titolo - Compania - Locație"
+                    company = ""
+                    if " - " in title:
+                        parts = title.split(" - ")
+                        if len(parts) >= 3:
+                            title = parts[0]
+                            company = parts[1]
+                    results.append(normalize_job(src_name, link, title, company, link, "Italia" if "it" in src_name else "Global", [q], desc, ""))
+            except Exception as e:
+                print(f"  [ERR] {src_name} parse: {e}")
+            time.sleep(0.5)
+    print(f"  [OK] Indeed: {len(results)} joburi găsite")
+    return results
+
+
+# === Hacker News "Who is hiring" (HTML) ===
+def scrape_hn(keywords):
+    """HN jobs page — parsează linkurile de joburi."""
+    print("[HN Jobs] Fetching...")
+    data = fetch_url(HN_JOBS, timeout=15)
+    if not data:
+        return []
+    results = []
+    # pattern: <a href="..." class="...">Title (Month Year)</a>
+    for m in re.finditer(r'<a href="([^"]+)"[^>]*class="[^"]*storylink[^"]*"[^>]*>([^<]+)</a>', data):
+        url, title = m.group(1), m.group(2).strip()
+        if not matches_keywords(title + " " + url, keywords + ["hiring", "Y Combinator"]):
+            continue
+        results.append(normalize_job("hn", url, title, "YC Startup", url if url.startswith("http") else "https://news.ycombinator.com" + url, "Remote/US", [], title, ""))
+    # fallback: orice link extern
+    if not results:
+        for m in re.finditer(r'href="(https?://(?!news.ycombinator)[^"]+)"[^>]*>([^<]{15,120})</a>', data):
+            url, title = m.group(1), m.group(3).strip()
+            if matches_keywords(title, keywords):
+                results.append(normalize_job("hn", url, title, "", url, "Remote", [], title, ""))
+    print(f"  [OK] HN: {len(results)} joburi găsite")
+    return results
+
+# === LinkedIn Guest API (HTML scraping) ===
+def scrape_linkedin(keywords):
+    """LinkedIn guest jobs API — caută în Italia și global."""
+    results = []
+    queries = [
+        ("tecnico di cantiere", "Italia"), ("capo cantiere", "Italia"),
+        ("site manager", "Italy"), ("construction manager", "Italy"),
+        ("BIM coordinator", "Italy"), ("project manager costruzioni", "Italia"),
+        ("direttore lavori", "Italia"), ("responsabile cantiere", "Italia"),
+        ("proptech", "Italy"), ("construction technology", "Italy"),
+    ]
+    seen = set()
+    for q, loc in queries:
+        url = f"{LINKEDIN_API}?keywords={urllib.parse.quote(q)}&location={urllib.parse.quote(loc)}&start=0"
+        data = fetch_url(url, timeout=15)
+        if not data:
+            continue
+        # extrage joburi din HTML: title + company + link
+        for m in re.finditer(r'data-job-id="(\d+)"', data):
+            jid = m.group(1)
+            if jid in seen:
+                continue
+            seen.add(jid)
+        # caută titluri
+        titles = re.findall(r'base-search-card__title[^>]*>([^<]+)<', data)
+        companies = re.findall(r'base-search-card__subtitle[^>]*>.*?aria-hidden="true"[^>]*>([^<]+)<', data, re.S)
+        links = re.findall(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"]+)"', data)
+        for i, title in enumerate(titles[:20]):
+            t = title.strip()
+            if not t or not matches_keywords(t.lower(), keywords):
+                continue
+            link = links[i] if i < len(links) else f"https://www.linkedin.com/jobs/view/{seen.pop() if seen else ''}"
+            comp = companies[i].strip() if i < len(companies) else ""
+            results.append(normalize_job("linkedin", link, t, comp, link, loc, [q], t, ""))
+    print(f"  [OK] LinkedIn: {len(results)} joburi găsite")
+    return results
+
 # === Main ===
 def main():
     keywords = KEYWORDS_DEFAULT
@@ -304,6 +505,54 @@ def main():
         all_jobs.extend(scrape_ejobs(keywords))
     except Exception as e:
         print(f"  [ERR] eJobs: {e}")
+    
+    time.sleep(1)
+    
+    # Remotive (API JSON)
+    try:
+        all_jobs.extend(scrape_remotive(keywords))
+    except Exception as e:
+        print(f"  [ERR] Remotive: {e}")
+    
+    time.sleep(1)
+    
+    # JustRemote (RSS)
+    try:
+        all_jobs.extend(scrape_justremote(keywords))
+    except Exception as e:
+        print(f"  [ERR] JustRemote: {e}")
+    
+    time.sleep(1)
+    
+    # Working Nomads (API JSON)
+    try:
+        all_jobs.extend(scrape_workingnomads(keywords))
+    except Exception as e:
+        print(f"  [ERR] WorkingNomads: {e}")
+    
+    time.sleep(1)
+    
+    # Indeed (RSS IT + global)
+    try:
+        all_jobs.extend(scrape_indeed(keywords))
+    except Exception as e:
+        print(f"  [ERR] Indeed: {e}")
+    
+    time.sleep(1)
+    
+    # Hacker News
+    try:
+        all_jobs.extend(scrape_hn(keywords))
+    except Exception as e:
+        print(f"  [ERR] HN: {e}")
+    
+    time.sleep(1)
+    
+    # LinkedIn
+    try:
+        all_jobs.extend(scrape_linkedin(keywords))
+    except Exception as e:
+        print(f"  [ERR] LinkedIn: {e}")
     
     # Deduplicate by URL
     seen_urls = set()
