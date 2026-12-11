@@ -47,6 +47,7 @@ HIMALAYAS_API = "https://himalayas.app/jobs/api"
 INDEED_IT_RSS = "https://it.indeed.com/rss?q="  # 403 blockat
 HN_JOBS = "https://news.ycombinator.com/jobs"
 LINKEDIN_API = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+INFOJOBS_SEARCH = "https://www.infojobs.it/locuri-di-lavoro?keyword="
 INDEED_COM_RSS = "https://www.indeed.com/rss?q="
 
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "jobs.json")
@@ -454,6 +455,40 @@ def scrape_linkedin(keywords):
     print(f"  [OK] LinkedIn: {len(results)} joburi găsite")
     return results
 
+
+# === InfoJobs Italia (HTML scrape) ===
+def scrape_infojobs(keywords):
+    """InfoJobs.it — caută joburi în Italia."""
+    results = []
+    queries = ["tecnico di cantiere", "capo cantiere", "site manager",
+               "project manager costruzioni", "BIM coordinator", "direttore lavori",
+               "responsabile cantiere", "construction manager", "cantiere",
+               "edilizia", "geometra", "ingegnere civile"]
+    seen = set()
+    for q in queries:
+        url = INFOJOBS_SEARCH + urllib.parse.quote(q)
+        data = fetch_url(url, timeout=15)
+        if not data:
+            continue
+        # InfoJobs: linkuri către joburi
+        for m in re.finditer(r'href="(/offerta/([0-9a-z-]+)/[^"]*)"', data):
+            slug_path, slug_id = m.group(1), m.group(2)
+            full = "https://www.infojobs.it" + slug_path
+            if full in seen:
+                continue
+            seen.add(full)
+            # caută titlul în apropiere
+            idx = m.end()
+            chunk = data[idx:idx+500]
+            tm = re.search(r'>([^<]{10,100})</', chunk)
+            title = tm.group(1).strip() if tm else slug_id.replace("-", " ").title()
+            if not matches_keywords(title.lower(), keywords + ["cantiere", "edilizia", "costruzioni", "construction"]):
+                continue
+            results.append(normalize_job("infojobs", slug_id, title, "", full, "Italia", [q], title, ""))
+        time.sleep(0.8)
+    print(f"  [OK] InfoJobs: {len(results)} joburi găsite")
+    return results
+
 # === Main ===
 def main():
     keywords = KEYWORDS_DEFAULT
@@ -554,6 +589,14 @@ def main():
     except Exception as e:
         print(f"  [ERR] LinkedIn: {e}")
     
+    time.sleep(1)
+    
+    # InfoJobs Italia
+    try:
+        all_jobs.extend(scrape_infojobs(keywords))
+    except Exception as e:
+        print(f"  [ERR] InfoJobs: {e}")
+    
     # Deduplicate by URL
     seen_urls = set()
     unique_jobs = []
@@ -565,6 +608,20 @@ def main():
             unique_jobs.append(job)
     
     # Sort by posted_at (newest first)
+    unique_jobs.sort(key=lambda j: j.get("posted_at", ""), reverse=True)
+    
+    # Păstrează joburile adăugate manual (source *-manual) din jobs.json existent
+    manual_jobs = []
+    if os.path.exists(OUTPUT_FILE):
+        try:
+            with open(OUTPUT_FILE, encoding="utf-8") as f:
+                old_data = json.load(f)
+            manual_jobs = [j for j in old_data.get("jobs", []) if str(j.get("source", "")).endswith("-manual")]
+        except Exception:
+            pass
+    for mj in manual_jobs:
+        if mj["url"] not in seen_urls:
+            unique_jobs.append(mj)
     unique_jobs.sort(key=lambda j: j.get("posted_at", ""), reverse=True)
     
     # Output
