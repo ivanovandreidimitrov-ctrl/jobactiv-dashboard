@@ -1,334 +1,166 @@
 {
-  "last_updated": "2026-12-11T07:01:43.283277+00:00",
-  "total_jobs": 38,
+  "last_updated": "2026-12-12T07:01:56.108795+00:00",
+  "total_jobs": 24,
   "sources": [
-    "eJobs",
-    "indeed-manual",
     "linkedin",
+    "indeed-manual",
+    "eJobs",
     "remoteok"
   ],
   "jobs": [
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/disegnatore-trice-tecnico-a-bim-specialist-%E2%80%93-noventa-di-piave-ve-at-tecnostrutture-4433354427?position=10&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=H%2Ff8b2sadJ%2BfCZ7xvgV2Lg%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-wehunt-4492610921?position=10&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=APLVXJkyANN%2Ftu%2B%2FJ3QwsA%3D%3D",
       "source": "linkedin",
-      "title": "Disegnatore/trice Tecnico/a (BIM Specialist) – Noventa di Piave (VE)",
+      "title": "BIM Coordinator",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/disegnatore-trice-tecnico-a-bim-specialist-%E2%80%93-noventa-di-piave-ve-at-tecnostrutture-4433354427?position=10&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=H%2Ff8b2sadJ%2BfCZ7xvgV2Lg%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-wehunt-4492610921?position=10&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=APLVXJkyANN%2Ftu%2B%2FJ3QwsA%3D%3D",
       "location": "Italy",
       "tags": [
-        "construction technology"
+        "BIM coordinator"
       ],
-      "description": "Disegnatore/trice Tecnico/a (BIM Specialist) – Noventa di Piave (VE)",
-      "posted_at": "2026-12-11T07:01:28.730923+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730928+00:00"
+      "description": "BIM Coordinator",
+      "posted_at": "2026-12-12T07:01:38.999843+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999848+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=9&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=upGDqlSqCme7M73Lz168ug%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-buromilan-4492902579?position=9&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=tBAeXn1RZeA%2BH0R2El7ZPA%3D%3D",
+      "source": "linkedin",
+      "title": "BIM Coordinator",
+      "company": "—",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-buromilan-4492902579?position=9&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=tBAeXn1RZeA%2BH0R2El7ZPA%3D%3D",
+      "location": "Italy",
+      "tags": [
+        "BIM coordinator"
+      ],
+      "description": "BIM Coordinator",
+      "posted_at": "2026-12-12T07:01:38.999831+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999835+00:00"
+    },
+    {
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-co-ordinators-bertonico-at-winthrop-technologies-4500114928?position=8&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=dPbbY6kFhkrl5qnGAYMQCA%3D%3D",
+      "source": "linkedin",
+      "title": "BIM Co-Ordinators - Bertonico",
+      "company": "—",
+      "url": "https://it.linkedin.com/jobs/view/bim-co-ordinators-bertonico-at-winthrop-technologies-4500114928?position=8&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=dPbbY6kFhkrl5qnGAYMQCA%3D%3D",
+      "location": "Italy",
+      "tags": [
+        "BIM coordinator"
+      ],
+      "description": "BIM Co-Ordinators - Bertonico",
+      "posted_at": "2026-12-12T07:01:38.999818+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999823+00:00"
+    },
+    {
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-capgemini-engineering-4484490570?position=7&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=0XuCFDmzrLdDD5awVwlfHQ%3D%3D",
+      "source": "linkedin",
+      "title": "BIM Coordinator",
+      "company": "—",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-capgemini-engineering-4484490570?position=7&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=0XuCFDmzrLdDD5awVwlfHQ%3D%3D",
+      "location": "Italy",
+      "tags": [
+        "BIM coordinator"
+      ],
+      "description": "BIM Coordinator",
+      "posted_at": "2026-12-12T07:01:38.999805+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999810+00:00"
+    },
+    {
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=6&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=dxocrE8ssRx36A0H2nii6Q%3D%3D",
       "source": "linkedin",
       "title": "BIM Coordinator_Milano",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=9&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=upGDqlSqCme7M73Lz168ug%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM Coordinator_Milano",
-      "posted_at": "2026-12-11T07:01:28.730900+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730904+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=8&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=oHbfqR5eWPhEwE375%2BMbXQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator - Roma",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=8&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=oHbfqR5eWPhEwE375%2BMbXQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM Coordinator - Roma",
-      "posted_at": "2026-12-11T07:01:28.730887+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730891+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-digital-twin-senior-consultant-at-bip-4489927258?position=7&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=vg0jX3jfKfhsIO0f84a1Qg%3D%3D",
-      "source": "linkedin",
-      "title": "BIM &amp; Digital Twin Senior Consultant",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-digital-twin-senior-consultant-at-bip-4489927258?position=7&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=vg0jX3jfKfhsIO0f84a1Qg%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM &amp; Digital Twin Senior Consultant",
-      "posted_at": "2026-12-11T07:01:28.730874+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730879+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-engineer-at-cebat-spa-4489584853?position=6&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=MESmtrbZl8u2I89YPqlaqQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Engineer",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-engineer-at-cebat-spa-4489584853?position=6&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=MESmtrbZl8u2I89YPqlaqQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM Engineer",
-      "posted_at": "2026-12-11T07:01:28.730860+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730865+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-modeler-bim-specialist-at-dmn-ingegneria-4466425092?position=5&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=kqvx5QcJA6%2B0ZXB%2BhDQsNg%3D%3D",
-      "source": "linkedin",
-      "title": "BIM MODELER / BIM SPECIALIST",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-modeler-bim-specialist-at-dmn-ingegneria-4466425092?position=5&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=kqvx5QcJA6%2B0ZXB%2BhDQsNg%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM MODELER / BIM SPECIALIST",
-      "posted_at": "2026-12-11T07:01:28.730847+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730852+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-technital-s-p-a-4498764510?position=4&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=FpzzndbVso5wB1%2BueXRbPw%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-technital-s-p-a-4498764510?position=4&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=FpzzndbVso5wB1%2BueXRbPw%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:28.730833+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730838+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-specialist-infrastructure-energy-division-at-3ti-progetti-4416034361?position=3&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=VsfX05mtgr2apcCLOgXt0w%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Specialist | Infrastructure &amp; Energy Division",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-specialist-infrastructure-energy-division-at-3ti-progetti-4416034361?position=3&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=VsfX05mtgr2apcCLOgXt0w%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM Specialist | Infrastructure &amp; Energy Division",
-      "posted_at": "2026-12-11T07:01:28.730818+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730823+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/pre-sales-technical-specialist-bim-italy-at-autodesk-4489007807?position=2&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=qOQAC0tbEq6V3P5Fdp6msw%3D%3D",
-      "source": "linkedin",
-      "title": "Pre-Sales Technical Specialist-BIM, Italy",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/pre-sales-technical-specialist-bim-italy-at-autodesk-4489007807?position=2&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=qOQAC0tbEq6V3P5Fdp6msw%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "Pre-Sales Technical Specialist-BIM, Italy",
-      "posted_at": "2026-12-11T07:01:28.730804+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730809+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-digital-twin-consultant-at-bip-4489926511?position=1&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=JQVpFkWQ9aQJA4Sw%2FSFmNw%3D%3D",
-      "source": "linkedin",
-      "title": "BIM &amp; Digital Twin Consultant",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-digital-twin-consultant-at-bip-4489926511?position=1&amp;pageNum=0&amp;refId=YUNxASc1vxorrFQL894Fcw%3D%3D&amp;trackingId=JQVpFkWQ9aQJA4Sw%2FSFmNw%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "construction technology"
-      ],
-      "description": "BIM &amp; Digital Twin Consultant",
-      "posted_at": "2026-12-11T07:01:28.730775+00:00",
-      "scraped_at": "2026-12-11T07:01:28.730792+00:00"
-    },
-    {
-      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=7&amp;pageNum=0&amp;refId=0ElFpBN2qlcwY9ZfI0HspQ%3D%3D&amp;trackingId=U9Z4dsq2dQNZNm12%2FfpVSA%3D%3D",
-      "source": "linkedin",
-      "title": "Construction Manager",
-      "company": "—",
-      "url": "https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=7&amp;pageNum=0&amp;refId=0ElFpBN2qlcwY9ZfI0HspQ%3D%3D&amp;trackingId=U9Z4dsq2dQNZNm12%2FfpVSA%3D%3D",
-      "location": "Italia",
-      "tags": [
-        "responsabile cantiere"
-      ],
-      "description": "Construction Manager",
-      "posted_at": "2026-12-11T07:01:27.823213+00:00",
-      "scraped_at": "2026-12-11T07:01:27.823219+00:00"
-    },
-    {
-      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-manager-at-mister-car-wash-4484760562?position=1&amp;pageNum=0&amp;refId=0ElFpBN2qlcwY9ZfI0HspQ%3D%3D&amp;trackingId=0KOj%2F9LyB0jChoNxk0VcAw%3D%3D",
-      "source": "linkedin",
-      "title": "Construction Manager",
-      "company": "—",
-      "url": "https://www.linkedin.com/jobs/view/construction-manager-at-mister-car-wash-4484760562?position=1&amp;pageNum=0&amp;refId=0ElFpBN2qlcwY9ZfI0HspQ%3D%3D&amp;trackingId=0KOj%2F9LyB0jChoNxk0VcAw%3D%3D",
-      "location": "Italia",
-      "tags": [
-        "responsabile cantiere"
-      ],
-      "description": "Construction Manager",
-      "posted_at": "2026-12-11T07:01:27.823161+00:00",
-      "scraped_at": "2026-12-11T07:01:27.823181+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-specialist-bim-coordinator-divisione-strutture-ghisalba-bg-e-milano-at-manpowergroup-italia-4495824848?position=10&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=myWjb0gxnzRAzDEwfrsptQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Specialist/BIM Coordinator Divisione Strutture - Ghisalba (BG) e Milano",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-specialist-bim-coordinator-divisione-strutture-ghisalba-bg-e-milano-at-manpowergroup-italia-4495824848?position=10&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=myWjb0gxnzRAzDEwfrsptQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "BIM coordinator"
-      ],
-      "description": "BIM Specialist/BIM Coordinator Divisione Strutture - Ghisalba (BG) e Milano",
-      "posted_at": "2026-12-11T07:01:25.988444+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988448+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-wehunt-4492610921?position=8&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=5MRXmqFIr3UJaXk2mC2VYQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-wehunt-4492610921?position=8&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=5MRXmqFIr3UJaXk2mC2VYQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "BIM coordinator"
-      ],
-      "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:25.988427+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988432+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-buromilan-4492902579?position=7&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=MVtEc8aCFAzY06dCwcYJYw%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-buromilan-4492902579?position=7&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=MVtEc8aCFAzY06dCwcYJYw%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "BIM coordinator"
-      ],
-      "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:25.988415+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988419+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-capgemini-engineering-4484490570?position=6&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=CRmAUK0nfUGKS2Q%2FS2JKSQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-capgemini-engineering-4484490570?position=6&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=CRmAUK0nfUGKS2Q%2FS2JKSQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "BIM coordinator"
-      ],
-      "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:25.988402+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988406+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=5&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=1U9Y1%2BHNZJo4a5EjgIe3AQ%3D%3D",
-      "source": "linkedin",
-      "title": "BIM Coordinator_Milano",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=5&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=1U9Y1%2BHNZJo4a5EjgIe3AQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-milano-at-techniconsult-group-4494130273?position=6&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=dxocrE8ssRx36A0H2nii6Q%3D%3D",
       "location": "Italy",
       "tags": [
         "BIM coordinator"
       ],
       "description": "BIM Coordinator_Milano",
-      "posted_at": "2026-12-11T07:01:25.988390+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988394+00:00"
+      "posted_at": "2026-12-12T07:01:38.999793+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999797+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=4&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=V8YA5VQli3PrKisCq%2BRGTA%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=5&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=eE6JYI08d5LBAFzDGBbrMw%3D%3D",
       "source": "linkedin",
       "title": "BIM Coordinator - Roma",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=4&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=V8YA5VQli3PrKisCq%2BRGTA%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-roma-at-cmb-societ%C3%A0-cooperativa-muratori-e-braccianti-di-carpi-4492065435?position=5&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=eE6JYI08d5LBAFzDGBbrMw%3D%3D",
       "location": "Italy",
       "tags": [
         "BIM coordinator"
       ],
       "description": "BIM Coordinator - Roma",
-      "posted_at": "2026-12-11T07:01:25.988377+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988382+00:00"
+      "posted_at": "2026-12-12T07:01:38.999780+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999784+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-gruppo-hera-4494549805?position=3&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=hAUZ0dVQaSdemHa74PniSw%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-gruppo-hera-4494549805?position=4&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=pLKee93iJ1rrL2ToCO%2Fb5A%3D%3D",
       "source": "linkedin",
       "title": "BIM Coordinator",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-gruppo-hera-4494549805?position=3&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=hAUZ0dVQaSdemHa74PniSw%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-gruppo-hera-4494549805?position=4&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=pLKee93iJ1rrL2ToCO%2Fb5A%3D%3D",
       "location": "Italy",
       "tags": [
         "BIM coordinator"
       ],
       "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:25.988364+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988368+00:00"
+      "posted_at": "2026-12-12T07:01:38.999766+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999771+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-deerns-4471453196?position=2&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=jBo1tiEzHbMoYukxi4JKUQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-at-deerns-4471453196?position=3&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=xFe89Pn5odLGXUtRvh47Rw%3D%3D",
       "source": "linkedin",
       "title": "BIM Coordinator",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-deerns-4471453196?position=2&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=jBo1tiEzHbMoYukxi4JKUQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-at-deerns-4471453196?position=3&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=xFe89Pn5odLGXUtRvh47Rw%3D%3D",
       "location": "Italy",
       "tags": [
         "BIM coordinator"
       ],
       "description": "BIM Coordinator",
-      "posted_at": "2026-12-11T07:01:25.988351+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988356+00:00"
+      "posted_at": "2026-12-12T07:01:38.999753+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999758+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-impiantistica-civile-e-industriale-at-claire-joster-4491944934?position=1&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=wCiMduy%2Fn9Fe%2B1gouHgBGA%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-coordinator-impiantistica-civile-e-industriale-at-claire-joster-4491944934?position=2&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=e1SiAFMDRRUf4um7MiT%2BJA%3D%3D",
       "source": "linkedin",
       "title": "BIM Coordinator | Impiantistica Civile e Industriale",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-impiantistica-civile-e-industriale-at-claire-joster-4491944934?position=1&amp;pageNum=0&amp;refId=0ivgCm1Dwz528vqYlVvu7g%3D%3D&amp;trackingId=wCiMduy%2Fn9Fe%2B1gouHgBGA%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/bim-coordinator-impiantistica-civile-e-industriale-at-claire-joster-4491944934?position=2&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=e1SiAFMDRRUf4um7MiT%2BJA%3D%3D",
       "location": "Italy",
       "tags": [
         "BIM coordinator"
       ],
       "description": "BIM Coordinator | Impiantistica Civile e Industriale",
-      "posted_at": "2026-12-11T07:01:25.988321+00:00",
-      "scraped_at": "2026-12-11T07:01:25.988340+00:00"
+      "posted_at": "2026-12-12T07:01:38.999739+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999744+00:00"
     },
     {
-      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-site-manager-at-centimark-corporation-4462450173?position=5&amp;pageNum=0&amp;refId=RNnvpoJjagIOzkhFp3%2Bw8Q%3D%3D&amp;trackingId=7xRQZf%2FFQPJVAfhrlGJCRw%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/bim-specialist-bim-coordinator-at-nuova-psc-srl-4500125201?position=1&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=Prq8qEwy%2FqOsqqdgrRQxOQ%3D%3D",
       "source": "linkedin",
-      "title": "Construction Site Manager",
+      "title": "BIM Specialist / BIM Coordinator",
       "company": "—",
-      "url": "https://www.linkedin.com/jobs/view/construction-site-manager-at-centimark-corporation-4462450173?position=5&amp;pageNum=0&amp;refId=RNnvpoJjagIOzkhFp3%2Bw8Q%3D%3D&amp;trackingId=7xRQZf%2FFQPJVAfhrlGJCRw%3D%3D",
-      "location": "Italia",
+      "url": "https://it.linkedin.com/jobs/view/bim-specialist-bim-coordinator-at-nuova-psc-srl-4500125201?position=1&amp;pageNum=0&amp;refId=pZFZytE%2BbwOnUWb84Kq4uw%3D%3D&amp;trackingId=Prq8qEwy%2FqOsqqdgrRQxOQ%3D%3D",
+      "location": "Italy",
       "tags": [
-        "capo cantiere"
+        "BIM coordinator"
       ],
-      "description": "Construction Site Manager",
-      "posted_at": "2026-12-11T07:01:24.795047+00:00",
-      "scraped_at": "2026-12-11T07:01:24.795059+00:00"
+      "description": "BIM Specialist / BIM Coordinator",
+      "posted_at": "2026-12-12T07:01:38.999710+00:00",
+      "scraped_at": "2026-12-12T07:01:38.999726+00:00"
     },
     {
-      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=1&amp;pageNum=0&amp;refId=RNnvpoJjagIOzkhFp3%2Bw8Q%3D%3D&amp;trackingId=wpw3EyE5ALTpP83OdDwxZA%3D%3D",
+      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=1&amp;pageNum=0&amp;refId=GjhAYeg0ubpK%2BBl7MkbQLA%3D%3D&amp;trackingId=Cq%2BTDyKeJvw3wvC1QmGk7w%3D%3D",
       "source": "linkedin",
       "title": "Construction Manager",
       "company": "—",
-      "url": "https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=1&amp;pageNum=0&amp;refId=RNnvpoJjagIOzkhFp3%2Bw8Q%3D%3D&amp;trackingId=wpw3EyE5ALTpP83OdDwxZA%3D%3D",
+      "url": "https://www.linkedin.com/jobs/view/construction-manager-at-centimark-corporation-4452600533?position=1&amp;pageNum=0&amp;refId=GjhAYeg0ubpK%2BBl7MkbQLA%3D%3D&amp;trackingId=Cq%2BTDyKeJvw3wvC1QmGk7w%3D%3D",
       "location": "Italia",
       "tags": [
         "capo cantiere"
       ],
       "description": "Construction Manager",
-      "posted_at": "2026-12-11T07:01:24.794994+00:00",
-      "scraped_at": "2026-12-11T07:01:24.795014+00:00"
+      "posted_at": "2026-12-12T07:01:37.875829+00:00",
+      "scraped_at": "2026-12-12T07:01:37.875851+00:00"
     },
     {
       "id": "eJobs-99265018",
@@ -341,22 +173,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926863+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926868+00:00"
+      "posted_at": "2026-12-12T07:01:00.906679+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906685+00:00"
     },
     {
-      "id": "eJobs-99273372",
+      "id": "eJobs-99258309",
       "source": "eJobs",
-      "title": "Tehnician Teren Stivuitoare",
+      "title": "Electrician Electromecanic",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-electromecanic/99258309",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926842+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926847+00:00"
+      "posted_at": "2026-12-12T07:01:00.906658+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906663+00:00"
     },
     {
       "id": "eJobs-99271552",
@@ -369,8 +201,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926824+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926829+00:00"
+      "posted_at": "2026-12-12T07:01:00.906634+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906639+00:00"
+    },
+    {
+      "id": "eJobs-99273372",
+      "source": "eJobs",
+      "title": "Tehnician Teren Stivuitoare",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/tehnician-teren-stivuitoare/99273372",
+      "location": "Romania",
+      "tags": [
+        "constructii"
+      ],
+      "description": "",
+      "posted_at": "2026-12-12T07:01:00.906612+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906617+00:00"
     },
     {
       "id": "eJobs-99262334",
@@ -383,8 +229,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926804+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926810+00:00"
+      "posted_at": "2026-12-12T07:01:00.906594+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906599+00:00"
     },
     {
       "id": "eJobs-99286504",
@@ -397,8 +243,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926766+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926772+00:00"
+      "posted_at": "2026-12-12T07:01:00.906573+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906579+00:00"
     },
     {
       "id": "eJobs-99291594",
@@ -411,8 +257,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926699+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926704+00:00"
+      "posted_at": "2026-12-12T07:01:00.906433+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906438+00:00"
     },
     {
       "id": "eJobs-99291599",
@@ -425,8 +271,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926675+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926680+00:00"
+      "posted_at": "2026-12-12T07:01:00.906409+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906414+00:00"
     },
     {
       "id": "eJobs-99294621",
@@ -439,36 +285,22 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926559+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926564+00:00"
+      "posted_at": "2026-12-12T07:01:00.906365+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906371+00:00"
     },
     {
-      "id": "eJobs-99294967",
+      "id": "eJobs-99295018",
       "source": "eJobs",
-      "title": "Inside Account Manager With English",
+      "title": "Senior Pricing And Revenue Manager Based In Budapest",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inside-account-manager-with-english/99294967",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/senior-pricing-and-revenue-manager-based-in-budapest/99295018",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2026-12-11T07:00:45.926498+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926504+00:00"
-    },
-    {
-      "id": "eJobs-99294970",
-      "source": "eJobs",
-      "title": "Mecanic Utilaje Industriale Confectii Textile Automotive",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/mecanic-utilaje-industriale-confectii-textile-automotive/99294970",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2026-12-11T07:00:45.926426+00:00",
-      "scraped_at": "2026-12-11T07:00:45.926451+00:00"
+      "posted_at": "2026-12-12T07:01:00.906264+00:00",
+      "scraped_at": "2026-12-12T07:01:00.906286+00:00"
     },
     {
       "id": "indeed-manual-b605ad4fb596dbd6",
@@ -486,6 +318,20 @@
       "scraped_at": "2026-12-11T05:00:00.463655+00:00"
     },
     {
+      "id": "remoteok-1138850",
+      "source": "remoteok",
+      "title": "Senior Enterprise Account Executive, UK",
+      "company": "Chaos",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
+      "location": "UK Only",
+      "tags": [
+        "sales"
+      ],
+      "description": "<p><strong>**This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.**</strong></p><p></p><p>Chaos is a leading global software company that provides world-class visualization and design solutions, empowering creative minds to bring ideas to life.</p><p></p><p>For over twenty years, Chaos has developed innovative technologies serving multiple industries, including architecture and design, media and entertainmen",
+      "posted_at": "2026-12-10T12:40:22+00:00",
+      "scraped_at": "2026-12-12T07:00:47.408038+00:00"
+    },
+    {
       "id": "remoteok-1138753",
       "source": "remoteok",
       "title": "Rail Systems Design Manager, Southern California",
@@ -497,49 +343,7 @@
       ],
       "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
       "posted_at": "2026-12-08T06:40:07+00:00",
-      "scraped_at": "2026-12-11T07:00:31.739236+00:00"
-    },
-    {
-      "id": "remoteok-1138752",
-      "source": "remoteok",
-      "title": "Labor Compliance Specialist - Construction",
-      "company": "AECOM",
-      "url": "https://remoteOK.com/remote-jobs/remote-labor-compliance-specialist-construction-aecom-1138752",
-      "location": "US Only",
-      "tags": [
-        "other"
-      ],
-      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
-      "posted_at": "2026-12-08T06:20:07+00:00",
-      "scraped_at": "2026-12-11T07:00:31.739419+00:00"
-    },
-    {
-      "id": "remoteok-1138701",
-      "source": "remoteok",
-      "title": "Mineral Economist",
-      "company": "AECOM",
-      "url": "https://remoteOK.com/remote-jobs/remote-mineral-economist-aecom-1138701",
-      "location": "US Only",
-      "tags": [
-        "other"
-      ],
-      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
-      "posted_at": "2026-12-07T06:20:04+00:00",
-      "scraped_at": "2026-12-11T07:00:31.745296+00:00"
-    },
-    {
-      "id": "remoteok-1138698",
-      "source": "remoteok",
-      "title": "Sr Counsel",
-      "company": "AECOM",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
-      "location": "US Only",
-      "tags": [
-        "exec"
-      ],
-      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the worldâs most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
-      "posted_at": "2026-12-07T05:20:04+00:00",
-      "scraped_at": "2026-12-11T07:00:31.745701+00:00"
+      "scraped_at": "2026-12-12T07:00:47.419255+00:00"
     }
   ]
 }
