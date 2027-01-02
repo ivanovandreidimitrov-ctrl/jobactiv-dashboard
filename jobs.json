@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01T07:01:54.918124+00:00",
-  "total_jobs": 24,
+  "last_updated": "2027-01-02T07:02:08.778008+00:00",
+  "total_jobs": 25,
   "sources": [
-    "linkedin",
-    "indeed-manual",
     "eJobs",
+    "indeed-manual",
+    "linkedin",
     "wwr"
   ],
   "jobs": [
     {
-      "id": "wwr--4670582496420565913",
+      "id": "wwr--4569493512559295798",
       "source": "wwr",
       "title": "Senior Designer – Denim",
       "company": "Comfrt",
@@ -18,231 +18,245 @@
       "tags": [],
       "description": "Headquarters:  United States\n      URL:   https://comfrt.com \n \n\n   About Us:     Comfrt is one of the fastest-growing direct-to-consumer brands, dedicated to blending mental wellness, inclusivity, and elevated comfort into every piece we create. Our mission goes beyond clothing — we strive to build",
       "posted_at": "Fri, 25 Dec 2026 00:40:20 +0000",
-      "scraped_at": "2027-01-01T07:00:40.019373+00:00"
+      "scraped_at": "2027-01-02T07:00:52.611891+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-pv-at-michael-page-4505074546?position=9&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=F83x4k00TElkJgzlGMQEpw%3D%3D",
-      "source": "linkedin",
-      "title": "Site Manager - PV",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-pv-at-michael-page-4505074546?position=9&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=F83x4k00TElkJgzlGMQEpw%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "site manager"
-      ],
-      "description": "Site Manager - PV",
-      "posted_at": "2027-01-01T07:01:35.214547+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214556+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-at-geko-s-p-a-4490366706?position=8&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=%2B%2F17FSQEsGivr3z8u9%2BzkQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-at-tate-4497453960?position=10&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=8RHgJpK5oBULVxFQPU6kDA%3D%3D",
       "source": "linkedin",
       "title": "Site Manager",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-at-geko-s-p-a-4490366706?position=8&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=%2B%2F17FSQEsGivr3z8u9%2BzkQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-at-tate-4497453960?position=10&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=8RHgJpK5oBULVxFQPU6kDA%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager",
-      "posted_at": "2027-01-01T07:01:35.214522+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214531+00:00"
+      "posted_at": "2027-01-02T07:01:45.368588+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368605+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500723915?position=7&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=JTRut%2FpRw7ATkOM8ViZ4YQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-pv-at-michael-page-4505074546?position=8&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=w824oaFmUIhHOnNStqf5IQ%3D%3D",
+      "source": "linkedin",
+      "title": "Site Manager - PV",
+      "company": "—",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-pv-at-michael-page-4505074546?position=8&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=w824oaFmUIhHOnNStqf5IQ%3D%3D",
+      "location": "Italy",
+      "tags": [
+        "site manager"
+      ],
+      "description": "Site Manager - PV",
+      "posted_at": "2027-01-02T07:01:45.368539+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368555+00:00"
+    },
+    {
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-at-geko-s-p-a-4490366706?position=7&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=LBp8lXoTcUkJrfiN9pmodA%3D%3D",
+      "source": "linkedin",
+      "title": "Site Manager",
+      "company": "—",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-at-geko-s-p-a-4490366706?position=7&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=LBp8lXoTcUkJrfiN9pmodA%3D%3D",
+      "location": "Italy",
+      "tags": [
+        "site manager"
+      ],
+      "description": "Site Manager",
+      "posted_at": "2027-01-02T07:01:45.368499+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368514+00:00"
+    },
+    {
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500723915?position=6&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=sD8K55vP1v%2F0BoU8qi1ZKQ%3D%3D",
       "source": "linkedin",
       "title": "Site Manager biometano",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500723915?position=7&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=JTRut%2FpRw7ATkOM8ViZ4YQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500723915?position=6&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=sD8K55vP1v%2F0BoU8qi1ZKQ%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager biometano",
-      "posted_at": "2027-01-01T07:01:35.214498+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214508+00:00"
+      "posted_at": "2027-01-02T07:01:45.368457+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368473+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500724943?position=6&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=fYgkQm%2BvXvSMQFiC0g8AJQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500724943?position=5&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=O22ksgtj5Kt9BsU9jFrSqg%3D%3D",
       "source": "linkedin",
       "title": "Site Manager biometano",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500724943?position=6&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=fYgkQm%2BvXvSMQFiC0g8AJQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-biometano-at-solarig-4500724943?position=5&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=O22ksgtj5Kt9BsU9jFrSqg%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager biometano",
-      "posted_at": "2027-01-01T07:01:35.214473+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214483+00:00"
+      "posted_at": "2027-01-02T07:01:45.368414+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368430+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-construction-manager-at-greenergy-4497605939?position=5&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=W2Q42OwPyMwALDC%2FazjihQ%3D%3D",
-      "source": "linkedin",
-      "title": "Site Construction Manager",
-      "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-construction-manager-at-greenergy-4497605939?position=5&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=W2Q42OwPyMwALDC%2FazjihQ%3D%3D",
-      "location": "Italy",
-      "tags": [
-        "site manager"
-      ],
-      "description": "Site Construction Manager",
-      "posted_at": "2027-01-01T07:01:35.214447+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214457+00:00"
-    },
-    {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-direttore-di-cantiere-%E2%80%93-settore-costruzioni-at-granit-societ%C3%A0-cooperativa-4473773774?position=4&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=%2BItEWU91yLzhG928RGeiHQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-direttore-di-cantiere-%E2%80%93-settore-costruzioni-at-granit-societ%C3%A0-cooperativa-4473773774?position=4&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=SsznCdfxYPJPTXbf379oqQ%3D%3D",
       "source": "linkedin",
       "title": "Site Manager / Direttore di Cantiere – Settore Costruzioni",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-direttore-di-cantiere-%E2%80%93-settore-costruzioni-at-granit-societ%C3%A0-cooperativa-4473773774?position=4&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=%2BItEWU91yLzhG928RGeiHQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-direttore-di-cantiere-%E2%80%93-settore-costruzioni-at-granit-societ%C3%A0-cooperativa-4473773774?position=4&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=SsznCdfxYPJPTXbf379oqQ%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager / Direttore di Cantiere – Settore Costruzioni",
-      "posted_at": "2027-01-01T07:01:35.214418+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214429+00:00"
+      "posted_at": "2027-01-02T07:01:45.368359+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368376+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/construction-manager-plant-at-saipem-4473794702?position=3&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=aOIqpAciLKGU7Ct4aeWDGA%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/construction-manager-plant-at-saipem-4473794702?position=3&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=Dmogoy0BmWjuLRZ%2FNma7Jg%3D%3D",
       "source": "linkedin",
       "title": "Construction Manager Plant",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/construction-manager-plant-at-saipem-4473794702?position=3&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=aOIqpAciLKGU7Ct4aeWDGA%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/construction-manager-plant-at-saipem-4473794702?position=3&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=Dmogoy0BmWjuLRZ%2FNma7Jg%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Construction Manager Plant",
-      "posted_at": "2027-01-01T07:01:35.214378+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214389+00:00"
+      "posted_at": "2027-01-02T07:01:45.368302+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368317+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-impianti-biometano-foggia-at-ali-professional-4507017442?position=2&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=xStSRvs4Tmw%2BtUHWWZTOuQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-impianti-biometano-foggia-at-ali-professional-4507017442?position=2&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=rP6YBek9d5G%2BJQq1NkJo1g%3D%3D",
       "source": "linkedin",
       "title": "Site Manager | Impianti Biometano [Foggia]",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-impianti-biometano-foggia-at-ali-professional-4507017442?position=2&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=xStSRvs4Tmw%2BtUHWWZTOuQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-impianti-biometano-foggia-at-ali-professional-4507017442?position=2&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=rP6YBek9d5G%2BJQq1NkJo1g%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager | Impianti Biometano [Foggia]",
-      "posted_at": "2027-01-01T07:01:35.214347+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214358+00:00"
+      "posted_at": "2027-01-02T07:01:45.368259+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368274+00:00"
     },
     {
-      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-responsabile-impianti-at-ali-professional-4504021492?position=1&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=d39eTVoV4K43kONmKW2OwQ%3D%3D",
+      "id": "linkedin-https://it.linkedin.com/jobs/view/site-manager-responsabile-impianti-at-ali-professional-4504021492?position=1&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=KQulP9QU2DsxPMxEeNchUw%3D%3D",
       "source": "linkedin",
       "title": "Site Manager - Responsabile Impianti",
       "company": "—",
-      "url": "https://it.linkedin.com/jobs/view/site-manager-responsabile-impianti-at-ali-professional-4504021492?position=1&amp;pageNum=0&amp;refId=Y6dWhO2ZOLPSuu4yk9Z3mQ%3D%3D&amp;trackingId=d39eTVoV4K43kONmKW2OwQ%3D%3D",
+      "url": "https://it.linkedin.com/jobs/view/site-manager-responsabile-impianti-at-ali-professional-4504021492?position=1&amp;pageNum=0&amp;refId=egd2TXaUUevYSbtPYAwwdw%3D%3D&amp;trackingId=KQulP9QU2DsxPMxEeNchUw%3D%3D",
       "location": "Italy",
       "tags": [
         "site manager"
       ],
       "description": "Site Manager - Responsabile Impianti",
-      "posted_at": "2027-01-01T07:01:35.214291+00:00",
-      "scraped_at": "2027-01-01T07:01:35.214319+00:00"
+      "posted_at": "2027-01-02T07:01:45.368182+00:00",
+      "scraped_at": "2027-01-02T07:01:45.368224+00:00"
     },
     {
-      "id": "eJobs-99297479",
-      "source": "eJobs",
-      "title": "Sef Santier In Instalatii Electrice",
+      "id": "linkedin-https://www.linkedin.com/jobs/view/aci-certified-construction-technician-at-intertek-building-construction-4481125509?position=9&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=Ff%2FLgCRjkJjroqcm6qLq9g%3D%3D",
+      "source": "linkedin",
+      "title": "ACI Certified Construction Technician",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/sef-santier-in-instalatii-electrice/99297479",
+      "url": "https://www.linkedin.com/jobs/view/aci-certified-construction-technician-at-intertek-building-construction-4481125509?position=9&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=Ff%2FLgCRjkJjroqcm6qLq9g%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "ACI Certified Construction Technician",
+      "posted_at": "2027-01-02T07:01:44.423925+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423938+00:00"
+    },
+    {
+      "id": "linkedin-https://www.linkedin.com/jobs/view/underground-construction-technician-at-the-contractor-consultants-4490993733?position=7&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=iTMxSrUDT9A1t9zxEWR2%2FQ%3D%3D",
+      "source": "linkedin",
+      "title": "Underground Construction Technician",
+      "company": "—",
+      "url": "https://www.linkedin.com/jobs/view/underground-construction-technician-at-the-contractor-consultants-4490993733?position=7&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=iTMxSrUDT9A1t9zxEWR2%2FQ%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "Underground Construction Technician",
+      "posted_at": "2027-01-02T07:01:44.423879+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423895+00:00"
+    },
+    {
+      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-technician-rapid-city-sd-at-midcontinent-4454454079?position=5&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=k24AChawW4Cwe2am91U9cg%3D%3D",
+      "source": "linkedin",
+      "title": "Construction Technician - Rapid City, SD",
+      "company": "—",
+      "url": "https://www.linkedin.com/jobs/view/construction-technician-rapid-city-sd-at-midcontinent-4454454079?position=5&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=k24AChawW4Cwe2am91U9cg%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "Construction Technician - Rapid City, SD",
+      "posted_at": "2027-01-02T07:01:44.423818+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423830+00:00"
+    },
+    {
+      "id": "linkedin-https://www.linkedin.com/jobs/view/underground-construction-technician-operator-locator-at-dcomm-4504340759?position=4&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=p9xn0i0MWLQ7GHGeLRAG2A%3D%3D",
+      "source": "linkedin",
+      "title": "Underground Construction Technician (Operator &amp; Locator)",
+      "company": "—",
+      "url": "https://www.linkedin.com/jobs/view/underground-construction-technician-operator-locator-at-dcomm-4504340759?position=4&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=p9xn0i0MWLQ7GHGeLRAG2A%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "Underground Construction Technician (Operator &amp; Locator)",
+      "posted_at": "2027-01-02T07:01:44.423784+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423797+00:00"
+    },
+    {
+      "id": "linkedin-https://www.linkedin.com/jobs/view/construction-technician-minot-nd-at-midcontinent-4496951311?position=3&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=ONYu2vBTyYK1bToWRf5NRw%3D%3D",
+      "source": "linkedin",
+      "title": "Construction Technician - Minot, ND",
+      "company": "—",
+      "url": "https://www.linkedin.com/jobs/view/construction-technician-minot-nd-at-midcontinent-4496951311?position=3&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=ONYu2vBTyYK1bToWRf5NRw%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "Construction Technician - Minot, ND",
+      "posted_at": "2027-01-02T07:01:44.423748+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423762+00:00"
+    },
+    {
+      "id": "linkedin-https://www.linkedin.com/jobs/view/underground-construction-technician-operator-locator-at-dcomm-4504344576?position=1&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=odJ7FGinA8hb%2FRP%2F%2FMTbWA%3D%3D",
+      "source": "linkedin",
+      "title": "Underground Construction Technician (Operator &amp; Locator)",
+      "company": "—",
+      "url": "https://www.linkedin.com/jobs/view/underground-construction-technician-operator-locator-at-dcomm-4504344576?position=1&amp;pageNum=0&amp;refId=0uhAjN%2FQQjmFmquoNpOugw%3D%3D&amp;trackingId=odJ7FGinA8hb%2FRP%2F%2FMTbWA%3D%3D",
+      "location": "Italia",
+      "tags": [
+        "tecnico di cantiere"
+      ],
+      "description": "Underground Construction Technician (Operator &amp; Locator)",
+      "posted_at": "2027-01-02T07:01:44.423673+00:00",
+      "scraped_at": "2027-01-02T07:01:44.423705+00:00"
+    },
+    {
+      "id": "eJobs-99297960",
+      "source": "eJobs",
+      "title": "Mecanic Mentenanta",
+      "company": "—",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/mecanic-mentenanta/99297960",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237901+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237906+00:00"
+      "posted_at": "2027-01-02T07:01:04.024376+00:00",
+      "scraped_at": "2027-01-02T07:01:04.024390+00:00"
     },
     {
-      "id": "eJobs-99302262",
+      "id": "eJobs-99298077",
       "source": "eJobs",
-      "title": "Inginer Proiectant Instalatii",
+      "title": "Ingineri In Domeniul Electric",
       "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-proiectant-instalatii/99302262",
+      "url": "https://www.ejobs.ro/user/locuri-de-munca/ingineri-in-domeniul-electric/99298077",
       "location": "Romania",
       "tags": [
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237881+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237887+00:00"
-    },
-    {
-      "id": "eJobs-99296655",
-      "source": "eJobs",
-      "title": "Inginer Proiectant Instalatii Electrice",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-proiectant-instalatii-electrice/99296655",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2027-01-01T07:00:53.237854+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237860+00:00"
-    },
-    {
-      "id": "eJobs-99296729",
-      "source": "eJobs",
-      "title": "Inginer Tehnician Electric Operare Si Mentenanta Centrale Fotovoltaice Saceni Proiect",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-tehnician-electric-operare-si-mentenanta-centrale-fotovoltaice-saceni-proiect/99296729",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2027-01-01T07:00:53.237834+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237840+00:00"
-    },
-    {
-      "id": "eJobs-99296763",
-      "source": "eJobs",
-      "title": "Electrician In Industria Petroliera",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-in-industria-petroliera/99296763",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2027-01-01T07:00:53.237811+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237817+00:00"
-    },
-    {
-      "id": "eJobs-99296765",
-      "source": "eJobs",
-      "title": "Electrician Productie",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/electrician-productie/99296765",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2027-01-01T07:00:53.237789+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237795+00:00"
-    },
-    {
-      "id": "eJobs-99286504",
-      "source": "eJobs",
-      "title": "Inginer Tehnician Mentenanta Industriala",
-      "company": "—",
-      "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-tehnician-mentenanta-industriala/99286504",
-      "location": "Romania",
-      "tags": [
-        "constructii"
-      ],
-      "description": "",
-      "posted_at": "2027-01-01T07:00:53.237752+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237758+00:00"
+      "posted_at": "2027-01-02T07:01:04.024279+00:00",
+      "scraped_at": "2027-01-02T07:01:04.024297+00:00"
     },
     {
       "id": "eJobs-99291594",
@@ -255,8 +269,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237700+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237706+00:00"
+      "posted_at": "2027-01-02T07:01:04.024121+00:00",
+      "scraped_at": "2027-01-02T07:01:04.024137+00:00"
     },
     {
       "id": "eJobs-99291599",
@@ -269,8 +283,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237680+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237686+00:00"
+      "posted_at": "2027-01-02T07:01:04.024064+00:00",
+      "scraped_at": "2027-01-02T07:01:04.024084+00:00"
     },
     {
       "id": "eJobs-99294621",
@@ -283,8 +297,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237638+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237644+00:00"
+      "posted_at": "2027-01-02T07:01:04.023914+00:00",
+      "scraped_at": "2027-01-02T07:01:04.023931+00:00"
     },
     {
       "id": "eJobs-99296032",
@@ -297,8 +311,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237585+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237591+00:00"
+      "posted_at": "2027-01-02T07:01:04.023780+00:00",
+      "scraped_at": "2027-01-02T07:01:04.023799+00:00"
     },
     {
       "id": "eJobs-99299055",
@@ -311,8 +325,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237537+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237545+00:00"
+      "posted_at": "2027-01-02T07:01:04.023674+00:00",
+      "scraped_at": "2027-01-02T07:01:04.023695+00:00"
     },
     {
       "id": "eJobs-99300324",
@@ -325,8 +339,8 @@
         "constructii"
       ],
       "description": "",
-      "posted_at": "2027-01-01T07:00:53.237468+00:00",
-      "scraped_at": "2027-01-01T07:00:53.237494+00:00"
+      "posted_at": "2027-01-02T07:01:04.023562+00:00",
+      "scraped_at": "2027-01-02T07:01:04.023605+00:00"
     },
     {
       "id": "indeed-manual-b605ad4fb596dbd6",
